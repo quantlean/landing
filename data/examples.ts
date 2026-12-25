@@ -1,6 +1,6 @@
 export type ExampleGroup = { name: string; subtitle: string; items: { name: string; description: string }[] };
 
-export const EXAMPLES_URL = "https://github.com/leanjs-dev/leanjs/tree/main/examples";
+export const EXAMPLES_URL = "https://github.com/quantlean/quantlean/tree/main/examples";
 
 export const exampleGroups: ExampleGroup[] = [
   {

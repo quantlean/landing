@@ -1,8 +1,8 @@
 export const links = {
-  github: "https://github.com/leanjs-dev/leanjs",
+  github: "https://github.com/quantlean/quantlean",
   npm: "https://www.npmjs.com/package/quantlean",
-  docs: "https://github.com/leanjs-dev/leanjs/tree/main/docs",
-  examples: "https://github.com/leanjs-dev/leanjs/tree/main/examples",
+  docs: "https://github.com/quantlean/quantlean/tree/main/docs",
+  examples: "https://github.com/quantlean/quantlean/tree/main/examples",
   lean: "https://github.com/QuantConnect/Lean",
   theOneTrade: "https://theonetrade.github.io",
   backtestKit: "https://www.npmjs.com/package/backtest-kit",
